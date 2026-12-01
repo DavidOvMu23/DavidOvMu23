@@ -11,7 +11,10 @@
 
 <br>
 
-<img src="assets/sections/about.svg" width="100%" alt="About — I'm David, a creative developer">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/sections/about.svg">
+  <img src="assets/sections/about-light.svg" width="100%" alt="About — I'm David, a creative developer">
+</picture>
 
 <p align="center">
   Software developer from Ontinyent, Spain, graduating in Multiplatform Application Development (DAM).<br>
@@ -28,7 +31,10 @@
 
 <br>
 
-<img src="assets/sections/experience.svg" width="100%" alt="Work Experience — Where I've worked">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/sections/experience.svg">
+  <img src="assets/sections/experience-light.svg" width="100%" alt="Work Experience — Where I've worked">
+</picture>
 
 <a href="https://designostudio.com/">
   <img src="assets/experience.svg" width="100%" alt="2026 · Web & Mobile Developer at Designo Studio (Full-Stack Development / DAM Internship)">
@@ -36,7 +42,10 @@
 
 <br><br>
 
-<img src="assets/sections/work.svg" width="100%" alt="Projects / Works — Selected Work">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/sections/work.svg">
+  <img src="assets/sections/work-light.svg" width="100%" alt="Projects / Works — Selected Work">
+</picture>
 
 <p align="center">
   <a href="https://github.com/DavidOvMu23/applemusic-presence"><img src="assets/cards/applemusic-presence.svg" width="49%" alt="applemusic-presence — Discord Rich Presence for Apple Music on macOS"></a>
@@ -47,18 +56,19 @@
 
 <br>
 
-<img src="assets/sections/stack.svg" width="100%" alt="Tech Stack — Tools I ship with">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/sections/stack.svg">
+  <img src="assets/sections/stack-light.svg" width="100%" alt="Tech Stack — Tools I ship with">
+</picture>
 
 <img src="assets/stack.svg" width="100%" alt="React Native, Next.js, TypeScript, Tailwind CSS, HTML, Expo, Flutter, Dart, CSS, .NET, Node.js, NestJS, Go, MongoDB, PostgreSQL, MariaDB, MySQL, SQL Server, Supabase, Docker, Git, Linux, Windows, AWS, macOS">
 
 <br><br>
 
-<img src="assets/sections/activity.svg" width="100%" alt="Activity — Life on GitHub">
-
-<p align="center">
-  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=DavidOvMu23&show_icons=true&hide_border=true&count_private=true&include_all_commits=true&border_radius=24&bg_color=080808&title_color=ffffff&text_color=999999&icon_color=6FD3E9&ring_color=F59E0B" alt="GitHub stats">
-  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=DavidOvMu23&layout=compact&hide_border=true&langs_count=8&border_radius=24&bg_color=080808&title_color=ffffff&text_color=999999" alt="Top languages">
-</p>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/sections/activity.svg">
+  <img src="assets/sections/activity-light.svg" width="100%" alt="Activity — Life on GitHub">
+</picture>
 
 <p align="center">
   <img width="98%" src="https://github-readme-streak-stats.herokuapp.com/?user=DavidOvMu23&hide_border=true&border_radius=24&background=080808&stroke=1f1f1f&ring=F59E0B&fire=F59E0B&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=6FD3E9&sideLabels=999999&dates=666666" alt="GitHub streak">
@@ -70,7 +80,10 @@
 
 <br>
 
-<img src="assets/sections/music.svg" width="100%" alt="Last Played — On repeat">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/sections/music.svg">
+  <img src="assets/sections/music-light.svg" width="100%" alt="Last Played — On repeat">
+</picture>
 
 <p align="center">
   <a href="https://spotify-github-profile.kittinanx.com/api/view.svg?uid=w0brjcetblqacq8zxrnqkiudc&redirect=true">
