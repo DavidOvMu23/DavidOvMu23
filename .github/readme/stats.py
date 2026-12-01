@@ -7,7 +7,7 @@ Locally:  GITHUB_TOKEN=xxx python .github/readme/stats.py
 """
 import argparse, datetime as dt, json, os, urllib.request
 
-from design import THEMES, T, begin, eyebrow, label, measure, svg_doc, write, gradient
+from design import THEMES, T, begin, delay, eyebrow, label, measure, svg_doc, write, gradient
 
 LOGIN = "DavidOvMu23"
 
@@ -95,9 +95,8 @@ def panel(theme, s):
         x = 48 + i * colw
         if i:
             b.append(f'<rect x="{x-24}" y="48" width="1" height="104" fill="{c["line"]}"/>')
-        b.append(T(x, 112, n, 62, "url(#g)" if i == 0 else c["text"], 300, ls=-2))
-        b.append(T(x, 140, a, 16, c["text"], 500))
-        b.append(T(x, 162, sub, 14, c["muted"]))
+        b.append(f'<g class="fu"{delay(.1 + i*.15)}>' + T(x, 112, n, 62, "url(#g)" if i == 0 else c["text"], 300, ls=-2) +
+                 T(x, 140, a, 16, c["text"], 500) + T(x, 162, sub, 14, c["muted"]) + '</g>')
     b.append(f'<rect x="48" y="196" width="{W-96}" height="1" fill="{c["line"]}"/>')
 
     # heatmap (weeks start on Sunday, like GitHub)
@@ -119,7 +118,13 @@ def panel(theme, s):
         wk = (d - first).days // 7
         wd = (d.weekday() + 1) % 7
         x, y = gx + wk * step, gy + wd * step
-        b.append(f'<rect x="{x}" y="{y}" width="{cell}" height="{cell}" rx="3.5" fill="{c["heat"][level(n)]}"/>')
+        lv = level(n)
+        if lv:
+            b.append(f'<rect x="{x}" y="{y}" width="{cell}" height="{cell}" rx="3.5" fill="{c["heat"][lv]}" class="pop"{delay(.6 + wk*.035)}/>')
+        else:
+            b.append(f'<rect x="{x}" y="{y}" width="{cell}" height="{cell}" rx="3.5" fill="{c["heat"][0]}" class="fi"{delay(.3 + wk*.02)}/>')
+        if d == days[-1][0] and n > 0:
+            b.append(f'<rect x="{x}" y="{y}" width="{cell}" height="{cell}" rx="3.5" fill="none" stroke="{c["heat"][lv]}" stroke-width="2" class="ping"/>')
         if d.day <= 7 and wd == 0 and d.month != last_month and wk < weeks - 1:
             b.append(T(x, gy - 12, MONTHS[d.month - 1], 12, c["muted"], fam="mono"))
             last_month = d.month
@@ -144,15 +149,14 @@ def panel(theme, s):
     cols = c["lang"] + [c["dim"]]
     for i, (name, pct) in enumerate(s["langs"]):
         w = bw * pct / 100
-        b.append(f'<rect x="{x:.1f}" y="{by}" width="{max(w-3,2):.1f}" height="10" rx="5" fill="{cols[i]}"/>')
+        b.append(f'<rect x="{x:.1f}" y="{by}" width="{max(w-3,2):.1f}" height="10" rx="5" fill="{cols[i]}" class="gx"{delay(1.2 + i*.25)}/>')
         x += w
     x = bx
     for i, (name, pct) in enumerate(s["langs"]):
-        b.append(f'<circle cx="{x+5}" cy="{by+40}" r="5" fill="{cols[i]}"/>')
-        b.append(T(x + 16, by + 45, name, 15, c["text"], 500))
         pw = measure(name, 15, 500)
         p = f"{pct:.1f} %"
-        b.append(T(x + 24 + pw, by + 45, p, 14, c["muted"], fam="mono"))
+        b.append(f'<g class="fu"{delay(1.4 + i*.2)}><circle cx="{x+5}" cy="{by+40}" r="5" fill="{cols[i]}"/>' +
+                 T(x + 16, by + 45, name, 15, c["text"], 500) + T(x + 24 + pw, by + 45, p, 14, c["muted"], fam="mono") + '</g>')
         x += 24 + pw + measure(p, 14, fam="mono") + 30
     H2 = by + 80
     body = "".join(b).replace(f'height="{H-1}"', f'height="{H2-1}"', 1)

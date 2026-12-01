@@ -71,11 +71,59 @@ def wrap(s, size, width, weight=400, fam="sans"):
     return lines + [cur]
 
 
-def gradient(id_, c, horizontal=True):
-    """Signature gradient of the portfolio (cyan -> ice -> amber)."""
-    return (f'<linearGradient id="{id_}" x1="0" y1="0" x2="1" y2="0">'
-            f'<stop offset="0" stop-color="{c["g1"]}"/><stop offset=".5" stop-color="{c["g2"]}"/>'
-            f'<stop offset="1" stop-color="{c["g3"]}"/></linearGradient>')
+def gradient(id_, c, flow=True, dur=7):
+    """Signature gradient of the portfolio (cyan -> ice -> amber). With flow=True
+    the colours slide back and forth, like the animated text on the site."""
+    anim = (f'<animateTransform attributeName="gradientTransform" type="translate" '
+            f'values="0 0;-0.5 0;0 0" dur="{dur}s" repeatCount="indefinite" '
+            f'calcMode="spline" keySplines=".45 0 .55 1;.45 0 .55 1"/>') if flow else ""
+    return (f'<linearGradient id="{id_}" x1="0" y1="0" x2="2" y2="0" spreadMethod="reflect">'
+            f'<stop offset="0" stop-color="{c["g1"]}"/><stop offset=".25" stop-color="{c["g2"]}"/>'
+            f'<stop offset=".5" stop-color="{c["g3"]}"/><stop offset=".75" stop-color="{c["g2"]}"/>'
+            f'<stop offset="1" stop-color="{c["g1"]}"/>{anim}</linearGradient>')
+
+
+ANIM_CSS = (
+    # entrance: fade + rise
+    ".fu{animation:fu 1s cubic-bezier(.2,.7,.2,1) both}"
+    "@keyframes fu{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}"
+    ".fi{animation:fi 1.2s ease-out both}@keyframes fi{from{opacity:0}to{opacity:1}}"
+    # grow from the left (bars, underlines)
+    ".gx{transform-box:fill-box;transform-origin:left center;animation:gx 1.4s cubic-bezier(.2,.7,.2,1) both}"
+    "@keyframes gx{from{transform:scaleX(0)}to{transform:scaleX(1)}}"
+    # pop in (cells, chips)
+    ".pop{transform-box:fill-box;transform-origin:center;animation:pop .6s cubic-bezier(.2,.9,.3,1.3) both}"
+    "@keyframes pop{from{opacity:0;transform:scale(.3)}to{opacity:1;transform:none}}"
+    # status ping
+    ".ping{transform-box:fill-box;transform-origin:center;animation:ping 2.4s cubic-bezier(0,0,.2,1) infinite}"
+    "@keyframes ping{0%{transform:scale(.6);opacity:.7}80%,100%{transform:scale(2.2);opacity:0}}"
+    # slow breathing glow
+    ".br{animation:br 5s ease-in-out infinite}@keyframes br{0%,100%{opacity:.55}50%{opacity:1}}"
+    # floating
+    ".fl{animation:fl 6s ease-in-out infinite}@keyframes fl{0%,100%{transform:translateY(0)}50%{transform:translateY(-8px)}}"
+    # arrow nudge
+    ".nu{animation:nu 3s ease-in-out infinite}@keyframes nu{0%,70%,100%{transform:none}80%{transform:translate(2px,-2px)}}"
+    # skeleton shimmer
+    ".sk{animation:sk 2.2s ease-in-out infinite}@keyframes sk{0%,100%{opacity:.5}50%{opacity:1}}"
+    # blinking caret
+    ".ca{animation:ca 1s steps(1) infinite}@keyframes ca{50%{opacity:0}}"
+    # shooting star
+    ".ss{animation:ss 9s linear infinite}@keyframes ss{0%{transform:translate(0,0);opacity:0}"
+    "2%{opacity:1}9%{transform:translate(-260px,130px);opacity:0}100%{transform:translate(-260px,130px);opacity:0}}"
+)
+
+
+def delay(s):
+    return f' style="animation-delay:{s:.2f}s"'
+
+
+def shooting_star(x, y, d=0.0, length=80):
+    return (f'<g class="ss" style="animation-delay:{d}s"><line x1="{x}" y1="{y}" x2="{x+length}" y2="{y-length/2}" '
+            f'stroke="url(#ssg)" stroke-width="1.4" stroke-linecap="round"/><circle cx="{x}" cy="{y}" r="1.6" fill="#fff"/></g>')
+
+
+SS_DEFS = ('<linearGradient id="ssg" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#fff"/>'
+           '<stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>')
 
 
 def label(x, y, s, c, size=13, fill=None, anchor="start"):
@@ -190,7 +238,8 @@ def svg_doc(w, h, body, title, defs="", extra_css=""):
             f'<style>{css}text{{font-kerning:normal}}'
             f'.sans{{font-family:DG,"Segoe UI",system-ui,-apple-system,sans-serif}}'
             f'.mono{{font-family:DGM,ui-monospace,Menlo,monospace}}'
-            f'.serif{{font-family:DPF,Georgia,serif;font-style:italic}}{extra_css}</style>\n'
+            f'.serif{{font-family:DPF,Georgia,serif;font-style:italic}}{ANIM_CSS}{extra_css}'
+            f'@media (prefers-reduced-motion:reduce){{*{{animation:none!important}}}}</style>\n'
             f'<defs>{defs}</defs>\n{body}\n</svg>\n')
 
 
