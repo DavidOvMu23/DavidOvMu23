@@ -1,102 +1,87 @@
 <a href="https://www.dev-id.dev">
-  <img src="assets/hero.svg" width="100%" alt="I help founders turn ideas into digital experiences. Hello, I'm David — a Mobile & Multiplatform Developer.">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="assets/hero-light.svg">
+    <img alt="David Oviedo. I help founders turn ideas into digital experiences. Mobile & Multiplatform Developer with Flutter, React Native and Next.js. Open to work." src="assets/hero-light.svg" width="100%">
+  </picture>
 </a>
 
-<p align="center">
-  <a href="mailto:hello@dev-id.dev"><img src="assets/buttons/connect.svg" height="46" alt="Let's Connect"></a>
-  <a href="https://www.dev-id.dev"><img src="assets/buttons/portfolio.svg" height="46" alt="Portfolio"></a>
-  <a href="https://www.linkedin.com/in/devid23"><img src="assets/buttons/linkedin.svg" height="46" alt="LinkedIn"></a>
-  <a href="https://www.instagram.com/dav_om23/"><img src="assets/buttons/instagram.svg" height="46" alt="Instagram"></a>
+<p>
+  <a href="https://www.dev-id.dev"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/portfolio-dark.svg"><img alt="Portfolio: dev-id.dev" src="assets/portfolio-light.svg" height="46"></picture></a>&nbsp;
+  <a href="mailto:hello@dev-id.dev"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/email-dark.svg"><img alt="Email: hello@dev-id.dev" src="assets/email-light.svg" height="46"></picture></a>&nbsp;
+  <a href="https://www.linkedin.com/in/devid23"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/linkedin-dark.svg"><img alt="LinkedIn" src="assets/linkedin-light.svg" height="46"></picture></a>&nbsp;
+  <a href="https://www.instagram.com/dav_om23/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/instagram-dark.svg"><img alt="Instagram" src="assets/instagram-light.svg" height="46"></picture></a>
 </p>
+
+### Hi, I'm David.
+
+Software developer from Ontinyent, Spain. I finished **Multiplatform Application Development (DAM)**, including an internship at **Designo Studio** where I helped build the company's new website and mobile app.
+
+I focus on **mobile and multiplatform** work with **Flutter** and **React Native**, and I enjoy solving problems and crafting intuitive, reliable experiences. I'm looking for my **first role** where I can add value, keep learning and grow as a developer.
 
 <br>
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/sections/about.svg">
-  <img src="assets/sections/about-light.svg" width="100%" alt="About — I'm David, a creative developer">
-</picture>
-
-<p align="center">
-  Software developer from Ontinyent, Spain, graduating in Multiplatform Application Development (DAM).<br>
-  I focus on mobile and multiplatform work with <b>Flutter</b> and <b>React Native</b>, and I'm specializing in mobile.<br>
-  I enjoy solving problems and crafting intuitive, reliable experiences.<br>
-  Currently looking for my first role where I can add value, keep learning and grow as a developer.
-</p>
-
-<p align="center">
-  <a href="https://www.credly.com/badges/11355288-40e2-42a0-9a1b-c9b12f62e0e3/public_url">
-    <img src="assets/certifications/aws-academy-graduate-cloud-foundations-training-bad.png" width="96" alt="AWS Academy Graduate — Cloud Foundations">
-  </a>
-</p>
-
-<br>
+### Highlights
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/sections/experience.svg">
-  <img src="assets/sections/experience-light.svg" width="100%" alt="Work Experience — Where I've worked">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/highlights-dark.svg">
+  <img alt="Collaboration: open communication, async updates, zero surprises. Remote, global, async: flexible with time zone communications. Built to perform: apps for Android, iOS, web and desktop." src="assets/highlights-light.svg" width="100%">
 </picture>
+
+<br><br>
+
+### Experience
 
 <a href="https://designostudio.com/">
-  <img src="assets/experience.svg" width="100%" alt="2026 · Web & Mobile Developer at Designo Studio (Full-Stack Development / DAM Internship)">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/experience-dark.svg">
+    <img alt="2026: Web & Mobile Developer at Designo Studio (Full-Stack Development / DAM internship). Built the company's new website and mobile app for clients and employees." src="assets/experience-light.svg" width="100%">
+  </picture>
 </a>
 
 <br><br>
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/sections/work.svg">
-  <img src="assets/sections/work-light.svg" width="100%" alt="Projects / Works — Selected Work">
-</picture>
+### Selected work
 
-<p align="center">
-  <a href="https://github.com/DavidOvMu23/applemusic-presence"><img src="assets/cards/applemusic-presence.svg" width="49%" alt="applemusic-presence — Discord Rich Presence for Apple Music on macOS"></a>
-  <a href="https://github.com/DavidOvMu23/Proyecto_CuidemJunts"><img src="assets/cards/cuidemjunts.svg" width="49%" alt="CuidemJunts — Phone follow-up platform for elderly people"></a>
-  <a href="https://github.com/DavidOvMu23/Viniloteca"><img src="assets/cards/viniloteca.svg" width="49%" alt="Viniloteca — Vinyl records app powered by Discogs"></a>
-  <a href="https://github.com/DavidOvMu23/NexusArena"><img src="assets/cards/nexusarena.svg" width="49%" alt="Nexus Arena — Odoo 18 eSports tournaments module"></a>
+<p>
+  <a href="https://designostudio.com/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/designo-studio-dark.svg"><img alt="Designo Studio, internship: full brand presence for a design studio with Next.js, React, TypeScript, Sanity CMS and Docker. Visit designostudio.com." src="assets/designo-studio-light.svg" width="49%"></picture></a>
+  <a href="https://github.com/DavidOvMu23/applemusic-presence"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/applemusic-presence-dark.svg"><img alt="applemusic-presence, own project: Discord Rich Presence for Apple Music on macOS, written in Go and shipped with Homebrew. View repository." src="assets/applemusic-presence-light.svg" width="49%"></picture></a>
+  <a href="https://github.com/DavidOvMu23/Proyecto_CuidemJunts"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cuidemjunts-dark.svg"><img alt="CuidemJunts, class project: phone follow-up platform for elderly people with Flutter, NestJS, PostgreSQL and Docker. View repository." src="assets/cuidemjunts-light.svg" width="49%"></picture></a>
+  <a href="https://github.com/DavidOvMu23/Viniloteca"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/viniloteca-dark.svg"><img alt="Viniloteca, class project: vinyl records app with React Native, Expo, Supabase and Zustand. View repository." src="assets/viniloteca-light.svg" width="49%"></picture></a>
+  <a href="https://github.com/DavidOvMu23/NexusArena"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/nexusarena-dark.svg"><img alt="Nexus Arena, class project: Odoo 18 module for eSports tournaments with Python, PostgreSQL and Docker. View repository." src="assets/nexusarena-light.svg" width="49%"></picture></a>
+  <a href="https://github.com/DavidOvMu23/Discoteca"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/discoteca-dark.svg"><img alt="Discoteca, class project: WPF desktop app for nightclub management with C#, .NET and MySQL. View repository." src="assets/discoteca-light.svg" width="49%"></picture></a>
 </p>
+
+**Code.** Own: [applemusic-presence](https://github.com/DavidOvMu23/applemusic-presence) ([Homebrew tap](https://github.com/DavidOvMu23/homebrew-tap))<br>
+Class projects: CuidemJunts ([frontend](https://github.com/DavidOvMu23/Frontend_CuidemJunts), [API](https://github.com/DavidOvMu23/Backend_CuidemJunts)) · [Viniloteca](https://github.com/DavidOvMu23/Viniloteca) · [Nexus Arena](https://github.com/DavidOvMu23/NexusArena) · [StyleHub](https://github.com/DavidOvMu23/StyleHub) · [Discoteca](https://github.com/DavidOvMu23/Discoteca)
 
 <br>
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/sections/stack.svg">
-  <img src="assets/sections/stack-light.svg" width="100%" alt="Tech Stack — Tools I ship with">
-</picture>
+### Stack
 
-<img src="assets/stack.svg" width="100%" alt="React Native, Next.js, TypeScript, Tailwind CSS, HTML, Expo, Flutter, Dart, CSS, .NET, Node.js, NestJS, Go, MongoDB, PostgreSQL, MariaDB, MySQL, SQL Server, Supabase, Docker, Git, Linux, Windows, AWS, macOS">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/stack-dark.svg">
+  <img alt="Stack by layers. Mobile & UI: Flutter + Dart, React Native + Expo, Next.js + React, TypeScript, Tailwind CSS. Backend: Node.js + NestJS, .NET + C#, Go, REST APIs + JWT, Supabase. Data: PostgreSQL, MySQL / MariaDB, MongoDB, SQL Server, Odoo + Python. Tooling: Docker, Git + GitHub, Linux, AWS Academy, Homebrew. Also worked with Riverpod, go_router, Dio, Zustand, TypeORM, Swagger, WPF, Sanity CMS, HTML & CSS, Figma, Android Studio, VS Code, Notion and Claude." src="assets/stack-light.svg" width="100%">
+</picture>
 
 <br><br>
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/sections/activity.svg">
-  <img src="assets/sections/activity-light.svg" width="100%" alt="Activity — Life on GitHub">
-</picture>
+### Certification
 
-<p align="center">
-  <img width="98%" src="https://github-readme-streak-stats.herokuapp.com/?user=DavidOvMu23&hide_border=true&border_radius=24&background=080808&stroke=1f1f1f&ring=F59E0B&fire=F59E0B&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=6FD3E9&sideLabels=999999&dates=666666" alt="GitHub streak">
-</p>
-
-<p align="center">
-  <img width="98%" src="https://raw.githubusercontent.com/DavidOvMu23/DavidOvMu23/output/snake.svg" alt="Contribution snake">
-</p>
-
-<br>
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/sections/music.svg">
-  <img src="assets/sections/music-light.svg" width="100%" alt="Last Played — On repeat">
-</picture>
-
-<p align="center">
-  <a href="https://spotify-github-profile.kittinanx.com/api/view.svg?uid=w0brjcetblqacq8zxrnqkiudc&redirect=true">
-    <img src="https://spotify-github-profile.kittinanx.com/api/view.svg?uid=w0brjcetblqacq8zxrnqkiudc&cover_image=true&theme=default&show_offline=false&background_color=080808&title_color=ffffff&text_color=999999&icon_color=F59E0B&bar_color_cover=true" height="340" alt="Spotify — now playing">
-  </a>
-</p>
-
-<br>
-
-<a href="https://www.dev-id.dev">
-  <img src="assets/footer.svg" width="100%" alt="Ready to bring your vision? — dev-id.dev">
+<a href="https://www.credly.com/badges/11355288-40e2-42a0-9a1b-c9b12f62e0e3/public_url">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/certification-dark.svg">
+    <img alt="AWS Academy Graduate: Cloud Foundations, by Amazon Web Services. Verify on Credly." src="assets/certification-light.svg" width="100%">
+  </picture>
 </a>
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=DavidOvMu23&color=1c1c1e&style=flat-square&label=PROFILE+VIEWS" alt="Profile views">
-</p>
+<br><br>
+
+### In numbers
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/stats-dark.svg">
+  <img alt="GitHub stats: contributions in the last year, active days, longest streak, public repositories and languages" src="assets/stats-light.svg" width="100%">
+</picture>
+
+<sub>Generated every day by a GitHub Action from the GitHub API.</sub>
